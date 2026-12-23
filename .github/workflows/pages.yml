@@ -29,3 +29,8 @@ jobs:
           path: '.'
       - id: deployment
         uses: actions/deploy-pages@v5
+      # avisa a Bing y otros buscadores (IndexNow) que la página cambió
+      - continue-on-error: true
+        run: |
+          U=https://aredown.github.io/eco-piano/
+          curl -sS -m 30 -o /dev/null -w 'IndexNow %{http_code}\n' -H 'content-type: application/json; charset=utf-8' https://api.indexnow.org/indexnow -d "{\"host\":\"aredown.github.io\",\"key\":\"819d4306a1d717fa6d21c34b35180f1b\",\"keyLocation\":\"${U}819d4306a1d717fa6d21c34b35180f1b.txt\",\"urlList\":[\"$U\",\"${U}en/\"]}"
