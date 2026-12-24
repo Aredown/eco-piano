@@ -39,4 +39,13 @@ App gratis para aprender piano. Oye tu piano por el micrófono (o por cable MIDI
 Scores come from [Mutopia Project](https://github.com/MutopiaProject/MutopiaProject) and [MuseTrainer library](https://github.com/musetrainer/library). Who transcribed each one, and under which license, is listed in [CREDITOS.md](CREDITOS.md) and inside the app, at the end of the song list.
 
 - Piano sound: [Salamander Grand Piano](https://archive.org/details/SalamanderGrandPianoV3) by Alexander Holm, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). A few samples, compressed.
+- Everything else, with full licenses: [terceros.txt](licencias/terceros.txt).
 - [Basic Pitch](https://github.com/spotify/basic-pitch) by Spotify and [TensorFlow.js](https://github.com/tensorflow/tfjs) by Google: [Apache 2.0](licencias/Apache-2.0.txt).
+
+A few scores are our own arrangements of public domain pieces.
+
+## Terms and privacy / Términos y privacidad
+
+[English](https://aredown.github.io/eco-piano/en/legal/) · [Español](https://aredown.github.io/eco-piano/legal/). Only add music that is yours, in the public domain or that you have permission to use. / Agrega solo música tuya, de dominio público o que tengas permiso de usar.
+
+Is something here yours that shouldn't be? / ¿Hay algo tuyo que no debería estar aquí? [Open an issue / Avisa aquí](https://github.com/Aredown/eco-piano/issues/new).

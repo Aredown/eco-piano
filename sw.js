@@ -1,6 +1,6 @@
 // Guarda la app completa para que abra sin internet. Al cambiar la versión baja la nueva y la usa la próxima vez que se abra.
 // Hay dos páginas, español (./) e inglés (en/): solo guarda las que esta persona usa.
-const V = 'eco-922632c1bb99', B = new URL('./', location).pathname, F = ['app.webmanifest', 'en/app.webmanifest', 'icono-180.png', 'icono-192.png', 'icono-512.png'];
+const V = 'eco-539c9580ff3a', B = new URL('./', location).pathname, F = ['app.webmanifest', 'en/app.webmanifest', 'icono-180.png', 'icono-192.png', 'icono-512.png'];
 const pag = u => { const p = new URL(u).pathname.replace(/index\.html$/, ''); return p === B ? './' : p === B + 'en/' ? 'en/' : null; };
 const nueva = f => new Request(f, { cache: 'reload' });
 oninstall = e => e.waitUntil((async () => {

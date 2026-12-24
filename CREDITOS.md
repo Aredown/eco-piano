@@ -11,23 +11,23 @@ Se convirtieron a notas para la app: se separaron las manos y se puso un solo te
 | Minueto en Fa | Anónimo / Bach | [Allen Garvin](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWVAnh113/anna-magdalena-03) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Minueto en Sol BWV Anh. 116 | Anónimo / Bach | [Allen Garvin](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWVAnh116/anna-magdalena-07) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Polonesa en Fa | Anónimo / Bach | [Steven McDougall](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV117a/BWV-117a) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
+| Appassionata, 2.º movimiento | Beethoven | [Andreas Scherer](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O57/LVB_Sonate_57_2) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Claro de luna, 1.er movimiento | Beethoven | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Claro de luna, 2.º movimiento | Beethoven | [Stewart Holmes](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O27/moonlight) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 | Claro de luna, 3.er movimiento | Beethoven | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | La tempestad, 1.er movimiento | Beethoven | [Stelios Samelis](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O31/LVB_Sonate_31no2_1) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Para Elisa (completa) | Beethoven | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
-| Para Elisa (fácil) | Beethoven | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
+| Para Elisa (fácil) | Beethoven | Eco Piano, arreglo propio | Dominio público |
 | Patética, 1.er movimiento | Beethoven | [Chris Sawer](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O13/pathetique-1) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Patética, 2.º movimiento | Beethoven | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Patética, 3.er movimiento | Beethoven | [Chris Sawer](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O13/pathetique-3) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
-| Quinta sinfonía, 1.er movimiento | Beethoven | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Sonata n.º 1, 1.er movimiento | Beethoven | [Stelios Samelis](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O2/LVB_Sonate_02no1_1) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Sonata op. 49 n.º 1, 1.er movimiento | Beethoven | [Stelios Samelis](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O49/LVB_Sonate_49no1_1) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Sonata op. 49 n.º 2, 1.er movimiento | Beethoven | [Stelios Samelis](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O49/LVB_Sonate_49no2_1) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Sonata op. 49 n.º 2, minueto | Beethoven | [Stelios Samelis](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O49/LVB_Sonate_49no2_2) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
+| Sonata op. 79, 2.º movimiento | Beethoven | [Stelios Samelis](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BeethovenLv/O79/LVB_Sonate_79_2) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Carmen, preludio | Bizet | [Alex O'S](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BizetG/prelude) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 | Canción de cuna | Brahms | [Diego Guillen](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BrahmsJ/LullabyBrahms-C) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
-| Danza húngara n.º 5 | Brahms | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Intermezzo op. 118 n.º 2 | Brahms | [Aron Fay](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BrahmsJ/O118/intermezzo) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Vals op. 39 n.º 15 | Brahms | [Brian D. Rude](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BrahmsJ/O39/waltz-op39-15) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Arabesque op. 100 n.º 2 | Burgmüller | [Bas Wassink](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BurgmullerJFF/O100/25EF-02) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
@@ -49,11 +49,10 @@ Se convirtieron a notas para la app: se separaron las manos y se puso un solo te
 | Progreso op. 100 n.º 6 | Burgmüller | [Bas Wassink](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BurgmullerJFF/O100/25EF-06) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Tierna flor op. 100 n.º 10 | Burgmüller | [Bas Wassink](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BurgmullerJFF/O100/25EF-10) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Canción rusa | Chaikovski | [Yiyu Zhou](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/TchaikovskyPI/O39/11RussianSong) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
-| El lago de los cisnes | Chaikovski | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
+| El lago de los cisnes | Chaikovski | Eco Piano, arreglo propio | Dominio público |
 | Las estaciones: enero | Chaikovski | [Till Rettig](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/TchaikovskyPI/O37/Tschaikowsky-op37.1) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Marcha de los soldados de madera | Chaikovski | [Anónimo](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/TchaikovskyPI/O39/05MarchOfTheWoodenSoldiers) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Oración de la mañana | Chaikovski | [Rem Zolotykh](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/TchaikovskyPI/O39/01MorningPrayer) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
-| Vals de las flores | Chaikovski | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Vieja canción francesa | Chaikovski | [David McNamara](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/TchaikovskyPI/O39/16OldFrenchSong) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Balada n.º 1 | Chopin | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Estudio «Arpa eólica» | Chopin | [Roland Goretzki](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/ChopinFF/O25/chopin-op-25-01) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
@@ -99,9 +98,8 @@ Se convirtieron a notas para la app: se separaron las manos y se puso un solo te
 | Sonatina en Si♭ | Händel | [David Maddock](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/HandelGF/HWV585/sonatina-in-b-flat-major) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Al mundo paz (Joy to the World) | Händel / Mason | [Steve Dunlop](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/HandelGF/antioch) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Sonata Hob. XVI:27, 1.er movimiento | Haydn | [Bas Wassink](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/HaydnFJ/HOB-XVI-27/hob-xvi-27-i-allegro-con-brio) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
-| Feliz cumpleaños | Hill | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
+| Aria de la suite n.º 3 | J. S. Bach | [Mike Blackstock](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV1068/bach_air_bmv_1068). Pasada a piano | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Aria del tabaco | J. S. Bach | [Allen Garvin](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV515/anna-magdalena-20a) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
-| Aria en Sol | J. S. Bach | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Fuga n.º 2 en Do menor | J. S. Bach | [Urs Metzger](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV847/fuga2) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 | Invención n.º 1 | J. S. Bach | [jeff covey](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV772/bach-invention-01) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 | Invención n.º 4 | J. S. Bach | [Allen Garvin](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV775/bach-invention-04) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
@@ -118,9 +116,9 @@ Se convirtieron a notas para la app: se separaron las manos y se puso un solo te
 | Suite francesa n.º 5, allemande | J. S. Bach | [Joel Mayes](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV816/french-suite-5) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Suite francesa n.º 5, gavota | J. S. Bach | [Joel Mayes](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV816/french-suite-5) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Suite francesa n.º 5, giga | J. S. Bach | [Joel Mayes](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV816/french-suite-5) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
-| Toccata y fuga en Re menor | J. S. Bach | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Variaciones Goldberg, aria | J. S. Bach | [JD Erickson](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV988/bwv-988-aria) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 | El Danubio azul (fácil) | J. Strauss hijo | [Nikos Kouremenos](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/StraussJJ/O314/blue_danube) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
+| A Breeze from Alabama | Joplin | [Daniel Škarda](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/JoplinS/a-breeze-from-alabama) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Bethena | Joplin | [Magnus Lewis-Smith](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/JoplinS/bethena/bethena-lys) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Elite Syncopations | Joplin | [Benjamin Bloomfield](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/JoplinS/EliteSyncopations) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Maple Leaf Rag | Joplin | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
@@ -140,8 +138,8 @@ Se convirtieron a notas para la app: se separaron las manos y se puso un solo te
 | Escuchad el son triunfal | Mendelssohn | [Steve Dunlop](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/Mendelssohn-BartholdyF/mendelssohn) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Góndola veneciana op. 30 n.º 6 | Mendelssohn | [Ryan Prince](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/Mendelssohn-BartholdyF/O30/LiederOhneWorte_-_Op30_No6) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Marcha nupcial | Mendelssohn | [Alexander Brock](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/Mendelssohn-BartholdyF/O61/Sommernachtstraum-wedding-march) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
+| Feliz cumpleaños | Mildred J. Hill | Eco Piano, arreglo propio | Dominio público |
 | Fantasía en Re menor K. 397 | Mozart | [Andrés Necochea](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/MozartWA/KV397/Fantasia) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
-| Lacrimosa | Mozart | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Marcha turca | Mozart | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Minueto K. 2 | Mozart | [Nicolas Morant](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/MozartWA/KV2/menuet_k2) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Pequeña marcha fúnebre K. 453a | Mozart | [Maurizio Tomasi](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/MozartWA/KV453a/k453a) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
@@ -152,7 +150,7 @@ Se convirtieron a notas para la app: se separaron las manos y se puso un solo te
 | Sonata K. 331, tema | Mozart | [Stelios Samelis](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/MozartWA/KV331/KV331_1_1_tema) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Cuadros de una exposición: El viejo castillo | Músorgski | [Knute Snortum](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/MussorgskyM/pictures-at-an-exhibition) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 | Cuadros de una exposición: Promenade | Músorgski | [Knute Snortum](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/MussorgskyM/pictures-at-an-exhibition) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
-| Canon en Re | Pachelbel | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
+| Canon en Re | Pachelbel | [Michael Fischer v. Mollard](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/PachelbelJ/Canon_per_3_Violini_e_Basso). Mano izquierda propia | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) |
 | Minueto en Sol | Petzold / Bach | [MuseTrainer library](https://github.com/musetrainer/library) | Dominio público |
 | Minueto en Sol menor | Petzold / Bach | [Allen Garvin](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWVAnh115/anna-magdalena-05) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Rondó | Pleyel | [Bas Wassink](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/PleyelIJ/pleyel-menuett) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
@@ -192,10 +190,12 @@ Se convirtieron a notas para la app: se separaron las manos y se puso un solo te
 | Piececita op. 68 n.º 5 | Schumann | [Philippe Hézaine](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchumannR/O68/schumann-op68-05-petite-piece) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 | Pobre huérfano op. 68 n.º 6 | Schumann | [Philippe Hézaine](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchumannR/O68/schumann-op68-06-pauvre-orpheline) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 | Primera pena op. 68 n.º 16 | Schumann | [Philippe Hézaine](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchumannR/O68/schumann-op68-16-premier-chagrin) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
+| Siciliana op. 68 n.º 11 | Schumann | [Philippe Hézaine](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchumannR/O68/schumann-op68-11-sicilienne) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 | Träumerei (Ensueño) | Schumann | [Ying-Chun Liu](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchumannR/O15/SchumannOp15No07) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Un suceso importante | Schumann | [Ying-Chun Liu](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchumannR/O15/SchumannOp15No06) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) |
 | Estudio en Do♯ menor op. 2 | Skriabin | [Guy D. Lederfein](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/ScriabinA/O2/scriabin_etude_2_1) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Barras y estrellas | Sousa | [Benjamin Bloomfield](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SousaJP/TheStarsAndStripesForever) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
+| The Liberty Bell | Sousa | [Benjamin Bloomfield](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SousaJP/TheLibertyBell) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | The Washington Post | Sousa | [Renato Biolcati Rinaldi](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SousaJP/sousa_washington_post) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
 | El buen rey Wenceslao | Tradicional | [James Kilfiger](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/Anonymous/GoodKingWenceslas) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
 | Romance anónimo | Tradicional española | [jeff covey](https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/Anonymous/spanish-romance) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es) |
